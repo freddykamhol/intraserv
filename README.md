@@ -12,6 +12,10 @@ npm run dev
 
 Danach unter [http://localhost:3000](http://localhost:3000) öffnen.
 
+In Plesk den Modus `Production` und die Startdatei `App.js` einstellen.
+Nach dem Ausrollen eines neuen Stands im App-Verzeichnis `npm ci` und
+`npm run build` ausführen und die App in Plesk neu starten.
+
 ## Login & Benutzerverwaltung
 
 - Start-Login: **demo / demo123** (Admin). Sobald der erste echte Benutzer
